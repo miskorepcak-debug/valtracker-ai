@@ -102,8 +102,8 @@
   },
   {
    "actual": null,
-   "close": null,
-   "clv": null,
+   "close": 0.4704,
+   "clv": -0.07325268817204311,
    "eid": "401910047",
    "game": "Brooklyn vs Charlotte",
    "kind": "prop",
@@ -127,8 +127,8 @@
   },
   {
    "actual": null,
-   "close": null,
-   "clv": null,
+   "close": 0.5938,
+   "clv": -0.04406249999999989,
    "eid": "401910047",
    "game": "Brooklyn vs Charlotte",
    "kind": "prop",
@@ -8302,6 +8302,6 @@
    "uid": "2026-11-06-MIAGSW-note"
   }
  ],
- "updated": 1795903442.492187,
+ "updated": 1795907097.9791136,
  "v": 1
 }
