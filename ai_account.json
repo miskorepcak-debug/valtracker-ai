@@ -6,6 +6,31 @@
    "clv": null,
    "eid": "401910050",
    "game": "Philadelphia vs Houston",
+   "kind": "team",
+   "label": "Philadelphia +13.5 (Philadelphia vs Houston)",
+   "line": 13.5,
+   "odds": 1.89,
+   "pid": "",
+   "prob": 0.573,
+   "ref": null,
+   "settled_ts": null,
+   "side": "",
+   "start": 1795915800.0,
+   "stat": "hc",
+   "status": "pending",
+   "strat": "E",
+   "team": "PHI",
+   "ts": 1795892778.2120733,
+   "uid": "2026-11-28-E-28PHIHOU-phi-hc13.5c",
+   "units": 0.2,
+   "why": "[auto] Zápasy (handicap): z trhu víťaza vychádza šanca krytia 57 % proti kurzu 1.89, EV +8 %. Kurz Niké overený pred zápisom: 1.89."
+  },
+  {
+   "actual": null,
+   "close": null,
+   "clv": null,
+   "eid": "401910050",
+   "game": "Philadelphia vs Houston",
    "kind": "prop",
    "label": "Alperen Sengun OVER 0.5 trojky",
    "line": 0.5,
@@ -8277,6 +8302,6 @@
    "uid": "2026-11-06-MIAGSW-note"
   }
  ],
- "updated": 1795889495.3432758,
+ "updated": 1795892788.3421228,
  "v": 1
 }
