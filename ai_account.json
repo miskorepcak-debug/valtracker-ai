@@ -152,8 +152,8 @@
   },
   {
    "actual": null,
-   "close": null,
-   "clv": null,
+   "close": 0.6511,
+   "clv": -0.07542997542997543,
    "eid": "401910046",
    "game": "Orlando vs Washington",
    "kind": "prop",
@@ -8302,6 +8302,6 @@
    "uid": "2026-11-06-MIAGSW-note"
   }
  ],
- "updated": 1795892788.3421228,
+ "updated": 1795903442.492187,
  "v": 1
 }
